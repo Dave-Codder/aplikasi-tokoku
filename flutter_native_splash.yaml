@@ -1,0 +1,8 @@
+flutter_native_splash:
+  color: "#FFFFFF" # Latar belakang putih
+  # image: assets/icon/icon.png # Path ke ikon aplikas
+  branding: assets/images/TokoKu.png
+  branding_mode: bottom # Posisi teks di bawah ikon
+  android: true # Aktifkan untuk Android
+  ios: true # Aktifkan untuk iOS
+  web: false # Nonaktifkan untuk web (opsional)
